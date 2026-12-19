@@ -1,0 +1,38 @@
+/* Total time display */
+.timer-display {
+    font-size: 2.5rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.05em;
+    color: #032d60;
+}
+
+/* Session time box */
+.session-box {
+    background-color: #f3f3f3;
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+}
+
+.session-label,
+.total-label {
+    color: #444;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.session-time {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.05em;
+    color: #1b5e20;
+}
+
+.saving-label {
+    color: #666;
+}
+
+/* Give the toggle button a consistent minimum width */
+.timer-button lightning-button {
+    min-width: 8rem;
+}
