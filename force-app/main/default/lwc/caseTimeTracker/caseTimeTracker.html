@@ -21,23 +21,10 @@
                     variant={buttonVariant}
                     icon-name={buttonIcon}
                     onclick={handleToggleTimer}
-                    disabled={isSaving}
+                    disabled={isBusy}
                     class="timer-button">
                 </lightning-button>
             </div>
-
-            <!-- Save button – shown after stopping when there is unsaved session time -->
-            <template if:true={showSaveButton}>
-                <div class="slds-text-align_center slds-m-top_small">
-                    <lightning-button
-                        label="Save Time"
-                        variant="brand"
-                        icon-name="utility:save"
-                        onclick={handleSaveTime}
-                        disabled={isSaving}>
-                    </lightning-button>
-                </div>
-            </template>
 
             <!-- Saving spinner -->
             <template if:true={isSaving}>
